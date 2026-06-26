@@ -1,0 +1,10 @@
+# dispatcher.list - carrier trunk groups for outbound routing
+#
+# format: setid destination_uri flags priority attrs
+#
+# Set 1: tenant "acme.cloudpbx.example" outbound trunk group (primary + backup carrier)
+1 sip:carrier-a.example.net:5060 0 0 weight=70
+1 sip:carrier-b.example.net:5060 0 1 weight=30
+
+# Set 2: tenant "globex.cloudpbx.example" outbound trunk group
+2 sip:carrier-c.example.net:5060 0 0 weight=100
