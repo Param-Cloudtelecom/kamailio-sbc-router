@@ -1,5 +1,8 @@
 # kamailio-sbc-router
 
+![License](https://img.shields.io/github/license/Param-Cloudtelecom/kamailio-sbc-router) ![Top Language](https://img.shields.io/github/languages/top/Param-Cloudtelecom/kamailio-sbc-router) ![Last Commit](https://img.shields.io/github/last-commit/Param-Cloudtelecom/kamailio-sbc-router)
+
+
 A Kamailio-based **Session Border Controller** routing layer for a multi-tenant
 Cloud PBX platform. This is the SIP signaling edge that sits in front of a
 FreeSWITCH/Asterisk core — it never touches media directly, it routes signaling
